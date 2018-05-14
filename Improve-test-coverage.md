@@ -5,12 +5,12 @@
 |--------------|------------------|
 |Document Status | Draft |
 |Document owner | Innocent Amadi |
-|Primary stakeholder | A member of the PR team |
+|Primary stakeholder | - |
 |Designer | Unassigned |
-|Developers | Sofien, Chineze, Rolake, TJ |
+|Developers | Oluebube |
 |Senior Engineer | |
 |Target Release Date | 29th June, 2017 |
-| Tech Team Lead | Sofien |
+| Tech Team Lead | - |
 
 
 ## Goals
