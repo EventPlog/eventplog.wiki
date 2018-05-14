@@ -29,7 +29,7 @@ As we move towards faster code delivery to prod, we have to make sure we’re bu
 
 ## Requirements
 
-|# | Title | User Story | Details | Notes |
+|# | Title | Chore | Details | Notes |
 |---|---|---|----| --- |
 |1. |Write tests for events components | Complete tests for all files in `src/js/components/events` | <ul><li>Tests for react components</li><li>Tests for reducers and actions</li></ul>| |
 |2. |Write tests for check-ins components | Complete tests for all files in `src/js/components/check-ins` | <ul><li>Tests for react components</li><li>Tests for reducers and actions</li></ul>| |
