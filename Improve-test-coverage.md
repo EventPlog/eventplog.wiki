@@ -9,7 +9,7 @@
 |Designer | Unassigned |
 |Developers | Oluebube |
 |Senior Engineer | |
-|Target Release Date | 29th June, 2017 |
+|Target Due Date | 28th May 2018 |
 | Tech Team Lead | - |
 
 
