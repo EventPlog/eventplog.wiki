@@ -1,10 +1,14 @@
 EventPlog Product roadmap
-* Create event
-* Add organizers
-* Add RSVPed guests
+* Charles can log in.
+* When newly registered, Charles can view a page to follow available organizers or create an event.
+* Charles can discover new events in a personalized events discovery page.
+* Prosper can create an event
+* Prosper can add members of his planning team to his event.
+* Prosper can view the event page of his event and see the check-in page, guests page and settings page
+* Charles can click on an event on the events discovery page and see the event and a button for him to check in.
+* Prosper can upload a CSV of RSVPed guests
 * [Check-in](https://github.com/TechMeetupsNG/eventplog/wiki/EPIC:-Charles-can-check-into-an-event-by-filling-a-form-or-scanning-a-code)
-* Onboarding message
-* Quick feedback ratings
-* Feedback form
-* Event planning
-* Event discovery
+* Prosper can specify an onboarding message for Charles to see when Charles newly checks in.
+* Charles can share quick feedback ratings on an event from the page or the bot by a 5-star rating system
+* Charles can click on a link to a post-event Feedback form and share feedback after an event.
+* Prosper and his team can plan an event.
