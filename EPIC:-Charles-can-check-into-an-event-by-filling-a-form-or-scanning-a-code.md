@@ -33,6 +33,12 @@ In our mission to help organizers and guests work together to improve the qualit
 
 ## Requirements
 
+Actions flow charts => 
+
+System architecture overview =>
+
+UML Diagram =>
+
 |# | Title | User Story | Details | Notes |
 |---|---|---|----| --- |
 |1. |Charles can scan a code on messenger to check into an event. | As a user, I can scan a code on messenger to check into an event. | <ul><li>We need to note when Charles signs in with the bot.</li><li>When Charles signs in, he should see the event-specific onboarding message, or a default if the former doesn’t exist.</li></ul>| |
