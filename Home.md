@@ -1,4 +1,4 @@
-#EventPlog Product roadmap
+# EventPlog Product roadmap
 ## MVP
 * Charles can log in.
 * When newly registered, Charles can view a page to follow available organizers or create an event.
