@@ -1,7 +1,7 @@
 # EventPlog Product roadmap
 ## MVP
 * [Charles can signup/login in with Facebook or google.](https://github.com/TechMeetupsNG/eventplog/wiki/Charles-can-sign-up-or-login-with-google-or-facebook)
-* When newly registered, Charles can view a page to follow available organizers or create an event.
+* [When newly registered, Charles can view a page to follow available organizations or create an event.](https://github.com/TechMeetupsNG/eventplog/wiki/When-newly-registered,-Charles-can-see-a-page-to-follow-existing-organizations-or-create-his-own-event)
 * Charles can discover new events in a personalized events discovery page.
 * Prosper can create an event.
 * Prosper can add members of his planning team to his event.
