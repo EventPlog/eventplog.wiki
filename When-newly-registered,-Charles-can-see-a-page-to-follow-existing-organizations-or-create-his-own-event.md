@@ -35,7 +35,9 @@ System architecture overview =>
 UML Diagram =>
 
 ## Mockups
-
+<hr>
+To view an image full screen, right click on it and click on 'Open image in another tab'
+<hr>
 ### Join-a-community page - Desktop HD
 
 ![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/Join%20a%20community%20page%20-%20desktop.png)
