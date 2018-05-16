@@ -36,6 +36,8 @@ System architecture overview =>
 UML Diagram =>
 ## Mockups
 
+To view an image full screen, right click and click on 'Open image in new tab'
+
 ### Sign up page - Desktop
 
 ![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/login%20page%20desktop.png)
