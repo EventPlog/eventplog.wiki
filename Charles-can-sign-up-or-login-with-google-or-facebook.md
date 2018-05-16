@@ -36,7 +36,7 @@ System architecture overview =>
 UML Diagram =>
 ## Mockups
 
-To view an image full screen, right click and click on 'Open image in new tab'
+To view an image full screen, right click on the image and click on 'Open image in new tab'
 
 ### Sign up page - Desktop
 
