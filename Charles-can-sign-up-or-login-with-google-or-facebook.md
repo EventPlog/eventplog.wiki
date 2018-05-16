@@ -34,14 +34,6 @@ Actions flow charts =>
 System architecture overview =>
 
 UML Diagram =>
-
-|# | Title | User Story | Details |
-|---|---|---|----|
-|1. |Charles can visit `eventplog.com/login` and see a static login page. | As a user, when I visit `eventplog.com/login` then I should see a static login page that matches mockup | <ul><li>Page should be deployed in staging.</li></ul>|
-|2. |Charles can visit `eventplog.com/login` and click on Facebook login button to login with Facebook. | As a user, when I  visit the `eventplog.com/login` and click on Facebook login button then I should be able to login. | <ul><li>Feature should be available on staging for User Acceptance Test (UAT). </li></ul>|
-|3. |Charles can visit `eventplog.com/signup` and see a static sign up page. | As a user, when I visit `eventplog.com/login` then I should see a static login page that matches mockup | <ul><li>Page should be deployed in staging.</li></ul>|
-|4. |Charles can visit `eventplog.com/signup` and click on Facebook button to sign up with Facebook. | As a user, when I  visit the `eventplog.com/signup` and click on Facebook login button then I should be able to sign up. | <ul><li>Feature should be available on staging for User Acceptance Test (UAT). </li></ul>|
-
 ## Mockups
 
 ### Sign up page - Desktop
@@ -51,3 +43,11 @@ UML Diagram =>
 ## Signup page - Mobile
 
 <img src="https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/Sign%20up%20page%20Mobile.png" width="250" />
+
+|# | Title | User Story | Details |
+|---|---|---|----|
+|1. |Charles can visit `eventplog.com/login` and see a static login page. | As a user, when I visit `eventplog.com/login` then I should see a static login page that matches mockup | <ul><li>Page should be deployed in staging.</li></ul>|
+|2. |Charles can visit `eventplog.com/login` and click on Facebook login button to login with Facebook. | As a user, when I  visit the `eventplog.com/login` and click on Facebook login button then I should be able to login. | <ul><li>Feature should be available on staging for User Acceptance Test (UAT). </li></ul>|
+|3. |Charles can visit `eventplog.com/signup` and see a static sign up page. | As a user, when I visit `eventplog.com/login` then I should see a static login page that matches mockup | <ul><li>Page should be deployed in staging.</li></ul>|
+|4. |Charles can visit `eventplog.com/signup` and click on Facebook button to sign up with Facebook. | As a user, when I  visit the `eventplog.com/signup` and click on Facebook login button then I should be able to sign up. | <ul><li>Feature should be available on staging for User Acceptance Test (UAT). </li></ul>|
+
