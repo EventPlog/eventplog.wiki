@@ -36,7 +36,7 @@ UML Diagram =>
 
 ## Mockups
 
-To view an image full screen, right click on it and click on 'Open image in another tab'
+To view an image full screen, right click on it and click on 'Open image in new tab'
 
 ### Join-a-community page - Desktop HD
 
