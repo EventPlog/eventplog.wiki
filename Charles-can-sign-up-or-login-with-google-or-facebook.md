@@ -50,4 +50,4 @@ UML Diagram =>
 
 ## Signup page - Mobile
 
-![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/Sign%20up%20page%20Mobile.png =250x)
+<img src="https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/Sign%20up%20page%20Mobile.png" width="250" />
