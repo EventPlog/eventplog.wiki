@@ -34,6 +34,12 @@ System architecture overview =>
 
 UML Diagram =>
 
+## Mockups
+
+### Join-a-community page - Desktop HD
+
+![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/Join%20a%20community%20page%20-%20desktop.png)
+
 |# | Title | User Story | Details |
 |---|---|---|----|
 |1. |When Charles has no event or isn't following any group, Charles can sign into the app and be redirected to the `/join-a-community` route. | As a user who has no event or community, when I log into app, then I will be redirected to the `/join-a-community` route to see a static page that matches mockup | <ul><li>Page should be deployed in staging.</li></ul>|
@@ -41,9 +47,3 @@ UML Diagram =>
 |3. |Charles can visit the `/join-a-community` route and click on a join button beside the name of a community to join it. | As a user, when I visit the `/join-a-community` route, then I should be able to click a button to join a community | <ul><li>Feature should be available on staging for UAT.</li></ul>|
 |4. |Charles can visit the `/join-a-community` route and click a button to be taken to `/events/new` page. | As a user, when I  visit the `/join-a-community` route, then I should be able to click a button to be taken to the `events/new` page | <ul><li>Feature should be available on staging for User Acceptance Test (UAT). </li></ul>|
 |5. |Charles can visit the `/join-a-community` route and click a `Done` button to be taken to `/events` page. | As a user, when I  visit the `/join-a-community` route, then I should be able to click a `Done` button to be taken to the `events` page | <ul><li>Feature should be available on staging for User Acceptance Test (UAT). </li></ul>|
-
-## Mockups
-
-### Join-a-community page - Desktop HD
-
-![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/Join%20a%20community%20page%20-%20desktop.png)
