@@ -1,8 +1,9 @@
 <img src="https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/assets/eventplog-logo-name-small.png" width="300px" />
-<br />
+&nbsp;
+
 Helping event organizers and guests work together to create meaningful events.
-<br />
-<br />
+&nbsp;
+
 ### Basic Flow Chart
 ![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/architecture/eventplog%20flowchart.png)
 
