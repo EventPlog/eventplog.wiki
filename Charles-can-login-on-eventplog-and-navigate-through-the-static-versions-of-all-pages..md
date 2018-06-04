@@ -56,7 +56,7 @@ To view an image full screen, right click on it and click on 'Open image in new 
 
 ### Charles' Event Page mobile
 
-![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Charles'%20Event%20Page%20-%20Mobile.png)
+<img src="https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Charles'%20Event%20Page%20-%20Mobile.png" width="250" />
 
 ### Communities Page
 
@@ -65,7 +65,8 @@ To view an image full screen, right click on it and click on 'Open image in new 
 
 ### Communities Page Mobile
 
-![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Communities%20Page%20-%20Mobile.png)
+<img src="https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Communities%20Page%20-%20Mobile.png" width="250" />
+
 
 ### Community Page
 
@@ -73,7 +74,7 @@ To view an image full screen, right click on it and click on 'Open image in new 
 
 ### Community Page moibile
 
-![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Community%20Page%20-%20Mobile.png)
+<img src="https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Community%20Page%20-%20Mobile.png" width="250" />
 
 ### Event Page
 
@@ -81,7 +82,7 @@ To view an image full screen, right click on it and click on 'Open image in new 
 
 ### Event Page Mobile
 
-![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Community%20Event%20Page%20-%20Mobile.png)
+<img src="https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Community%20Event%20Page%20-%20Mobile.png" width="250" />
 
 ### Event Backstage (Planning)
 
