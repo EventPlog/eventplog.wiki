@@ -7,7 +7,7 @@
 |Document owner | Innocent Amadi |
 |Primary stakeholder | - |
 |Designer | Unassigned |
-|Developers | Innocent, Oluebube |
+|Developers | Innocent, Oluebube, Anayo |
 |Senior Engineer | |
 |Target Due Date | 11th June 2018 |
 | Tech Team Lead | Innocent Amadi |
