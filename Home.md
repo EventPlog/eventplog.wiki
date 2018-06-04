@@ -14,14 +14,27 @@ Board: [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2171549)
 ## MVP
 * [Charles can signup/login in with Facebook or google.](https://github.com/TechMeetupsNG/eventplog/wiki/Charles-can-sign-up-or-login-with-google-or-facebook)
 * [When newly registered, Charles can view a page to follow available organizations or create an event.](https://github.com/TechMeetupsNG/eventplog/wiki/When-newly-registered,-Charles-can-see-a-page-to-follow-existing-organizations-or-create-his-own-event)
+* Charles can login and navigate through the static version of all pages.
 * Charles can reset his password if/when he forgets.
 * Charles can discover new events in a personalized events discovery page.
-* Prosper can create an event.
-* Prosper can add members of his planning team to his event.
-* Prosper can view the event page of his event and see the check-in page, guests page and settings page.
-* Charles can click on an event on the events discovery page and see the event and a button for him to check in.
-* Prosper can upload a CSV of RSVPed guests.
-* Prosper can also fill a form to add to the list of RSVPed guests.
+* Prosper can create a community
+* Prosper can edit and publish a community.
+* Prosper can create an event in his community.
+* Prosper can edit and publish his event.
+* [Backstage] Prosper can view the backstage page of his event and see the planning page, guests page and settings page.
+* [Backstage] [Planning] Prosper can add members of his planning team to his event.
+* [Backstage] [Planning] Prosper can visit the backstage and see a default planning todo list.
+* [Backstage] [Planning] Prosper can add/edit items on a planning todo list (description, owner, deadline, status).
+* [Backstage] [Planning] Prosper can comment on a task in the planning page.
+* [Backstage] [Guests] Prosper can view guests that have indicated interested to attend his event.
+* [Backstage] [Guests] Prosper can fill a form to add Charles to the list of RSVPed guests.
+* [Backstage] [Guests] Prosper can upload a CSV of RSVPed guests.
+* [Backstage] [Guests] Prosper can check-in guests on the guests list.
+* [Backstage] [Guests] Prosper can display a check-in code.
+* [Backstage] [Feedback] Prosper can view a feedback report.
+* [Backstage] [Feedback] Prosper can add a link to a feedback form to override the default.
+* [Backstage] [Feedback] Prosper can send feedback message as an announcement
+* Charles can click on an event on the events discovery page and see the event and a button for him to indicate interest.
 * [Prosper can check Charles into his event by filling a form or asking him to scan a code.](https://github.com/TechMeetupsNG/eventplog/wiki/EPIC:-Charles-can-check-into-an-event-by-filling-a-form-or-scanning-a-code)
 * Charles can click on a link to a post-event Feedback form and share feedback after an event.
 
