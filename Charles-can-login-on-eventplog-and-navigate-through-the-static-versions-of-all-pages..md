@@ -91,3 +91,7 @@ To view an image full screen, right click on it and click on 'Open image in new 
 ### Event Backstage (Guests)
 
 ![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Event%20BackStage%20-%20Guests.png)
+
+### Terms and conditions
+
+![](https://github.com/TechMeetupsNG/frontend-designs/blob/master/eventplog/mockups/static-pages-epic/Terms%20and%20Conditions%20Page.png)
